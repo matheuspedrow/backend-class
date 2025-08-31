@@ -1,0 +1,14 @@
+{
+  "name": "exercicio-09-put-atualizacao",
+  "version": "1.0.0",
+  "description": "Exercício 09 - PUT atualização de item",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
+

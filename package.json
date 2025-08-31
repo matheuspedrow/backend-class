@@ -1,0 +1,35 @@
+{
+  "name": "backend-senac-didatico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repositório didático de backend com Node.js e Express",
+  "license": "MIT",
+  "scripts": {
+    "start:01": "node 01_hello_world/app.js",
+    "start:02": "node 02_rotas_basicas/app.js",
+    "start:03": "node 03_parametros_query/app.js",
+    "start:04": "node 04_parametros_rota/app.js",
+    "start:05": "node 05_json_response/app.js",
+    "start:06": "node 06_post_request/app.js",
+    "start:07": "node 07_get_listagem/app.js",
+    "start:08": "node 08_post_criacao/app.js",
+    "start:09": "node 09_put_atualizacao/app.js",
+    "dev:01": "nodemon 01_hello_world/app.js",
+    "dev:02": "nodemon 02_rotas_basicas/app.js",
+    "dev:03": "nodemon 03_parametros_query/app.js",
+    "dev:04": "nodemon 04_parametros_rota/app.js",
+    "dev:05": "nodemon 05_json_response/app.js",
+    "dev:06": "nodemon 06_post_request/app.js",
+    "dev:07": "nodemon 07_get_listagem/app.js",
+    "dev:08": "nodemon 08_post_criacao/app.js",
+    "dev:09": "nodemon 09_put_atualizacao/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
+
+

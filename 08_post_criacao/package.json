@@ -1,0 +1,14 @@
+{
+  "name": "exercicio-08-post-criacao",
+  "version": "1.0.0",
+  "description": "Exercício 08 - POST criação de item",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
+

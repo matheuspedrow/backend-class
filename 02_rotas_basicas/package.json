@@ -1,0 +1,14 @@
+{
+  "name": "exercicio-02-rotas-basicas",
+  "version": "1.0.0",
+  "description": "Exercício 02 - Rotas básicas GET com Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
+

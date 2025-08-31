@@ -1,0 +1,14 @@
+{
+  "name": "exercicio-07-get-listagem",
+  "version": "1.0.0",
+  "description": "Exercício 07 - GET listagem de itens",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
+

@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "01_hello_world",
+    "02_rotas_basicas",
+    "03_parametros_query",
+    "04_parametros_rota",
+    "05_json_response",
+    "06_post_request",
+    "07_get_listagem",
+    "08_post_criacao",
+    "09_put_atualizacao"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "**/node_modules/**"
+  ],
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
+
+
